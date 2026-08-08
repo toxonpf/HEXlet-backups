@@ -1,0 +1,37 @@
+filename = 'hexkeys-fabric-1.20.1-0.1.6.jar'
+name = 'Hex Keys'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '0.1.6-fabric'
+
+[download]
+hash = 'a671612083fa5575fbaf8fcbadad7e9884162890d4e218d74ea71150deba56e751678bfafd4d91999f6fd91cae88236bcf926159b3efda730ff7d61671785c88'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/OuSEOOSY/versions/X2nFe4sf/hexkeys-fabric-1.20.1-0.1.6.jar'
+
+[update.modrinth]
+mod-id = 'OuSEOOSY'
+version = 'X2nFe4sf'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Ha28R6CL'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'nTW3yKrm'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'lhGA9TYQ'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'cD0Pm8om'
+type = 'REQUIRED'
