@@ -1,0 +1,25 @@
+filename = 'smoothswapping-0.9.3.2-1.20.1-fabric.jar'
+name = 'Smooth Swapping'
+side = 'client'
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20', '1.20.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '0.9.3.2-1.20.1'
+
+[download]
+hash = 'f65c0a37f908fbad0240b36e024f629e8245faa87b5f6fea871c1466fbeaada7e664324275b1940a81cb0f97877b37bfea29ec6141229178b26d0e44652f7903'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/ydZic5r4/versions/p1W6XQFV/smoothswapping-0.9.3.2-1.20.1-fabric.jar'
+
+[update.modrinth]
+mod-id = 'ydZic5r4'
+version = 'p1W6XQFV'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'mOgUt4GM'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
