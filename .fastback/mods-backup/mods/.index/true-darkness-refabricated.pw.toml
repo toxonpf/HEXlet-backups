@@ -1,0 +1,25 @@
+filename = 'darkness-fabric-1.2.0+mc1.20.1.jar'
+name = 'True Darkness Refabricated'
+side = 'client'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20', '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.2.0'
+
+[download]
+hash = '1ad53b72ecd77ad999d7e26f530fbab8517f0662c31b32b4ef6a921620642f167630b8f00e31855c3751f8106c7f1d1f8614cf4e97cfcb075b791d015543ecfd'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Pf8PJBb5/versions/U3qOXes3/darkness-fabric-1.2.0%2Bmc1.20.1.jar'
+
+[update.modrinth]
+mod-id = 'Pf8PJBb5'
+version = 'U3qOXes3'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ccKDOlHs'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
