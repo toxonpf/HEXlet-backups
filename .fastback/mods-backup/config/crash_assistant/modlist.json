@@ -1,0 +1,1652 @@
+{
+  "fabric-loader-0.19.3.jar (modloader)": {
+    "jarName": "fabric-loader-0.19.3.jar (modloader)",
+    "modId": "fabric",
+    "version": "fabric-loader-0.19.3.jar"
+  },
+  "[fabric]ctov-3.4.14.jar": {
+    "jarName": "[fabric]ctov-3.4.14.jar",
+    "modId": "ctov",
+    "version": "3.4.14",
+    "curseForgeHash": 1708895956,
+    "modrinthHash": "398954d32ba01fe63e2ae8a49c5921089f7e3eb7"
+  },
+  "alexsmobs-2.0.8-fabric+1.20.1.jar": {
+    "jarName": "alexsmobs-2.0.8-fabric+1.20.1.jar",
+    "modId": "alexsmobs",
+    "version": "2.0.8",
+    "curseForgeHash": 4019860147,
+    "modrinthHash": "958f26949d21a04699d8a40efbe0c4c9ea553994"
+  },
+  "almanac-1.20.x-fabric-1.0.2.jar": {
+    "jarName": "almanac-1.20.x-fabric-1.0.2.jar",
+    "modId": "almanac",
+    "version": "1.0.2",
+    "curseForgeHash": 788280319,
+    "modrinthHash": "0f31abe886e9785592f1896c7c1ffe5992e2c6de"
+  },
+  "almostunified-fabric-1.20.1-0.10.1.jar": {
+    "jarName": "almostunified-fabric-1.20.1-0.10.1.jar",
+    "modId": "almostunified",
+    "version": "1.20.1-0.10.1",
+    "curseForgeHash": 2610592379,
+    "modrinthHash": "fa278467a7a9af0a69517a84ed09fb725d3fa1fd"
+  },
+  "alternate-current-mc1.20-1.9.0.jar": {
+    "jarName": "alternate-current-mc1.20-1.9.0.jar",
+    "modId": "alternate-current",
+    "version": "1.9.0",
+    "curseForgeHash": 1912033628,
+    "modrinthHash": "f09b6c60556ca329b82d4bdb965dd4f574c0e1e3"
+  },
+  "animatica-0.6.1+1.20.4.jar": {
+    "jarName": "animatica-0.6.1+1.20.4.jar",
+    "modId": "animatica",
+    "version": "0.6.1+1.20.4",
+    "curseForgeHash": 1524237127,
+    "modrinthHash": "f6abc5ab768db299e688fa2c07dc0840fb57e487"
+  },
+  "appleskin-fabric-mc1.20.1-2.5.1.jar": {
+    "jarName": "appleskin-fabric-mc1.20.1-2.5.1.jar",
+    "modId": "appleskin",
+    "version": "2.5.1+mc1.20",
+    "curseForgeHash": 3598082303,
+    "modrinthHash": "d0f11243f79c071416bbcee781ae93eb57a0283c"
+  },
+  "architectury-9.2.14-fabric.jar": {
+    "jarName": "architectury-9.2.14-fabric.jar",
+    "modId": "architectury",
+    "version": "9.2.14",
+    "curseForgeHash": 376046230,
+    "modrinthHash": "4fa65e32dbf63a871a30fe8ec6fbff9a4b8d007d"
+  },
+  "backpacked-fabric-1.20.1-3.0.9.jar": {
+    "jarName": "backpacked-fabric-1.20.1-3.0.9.jar",
+    "modId": "backpacked",
+    "version": "3.0.9",
+    "curseForgeHash": 3828114489,
+    "modrinthHash": "052417230c4230fe4b1e101e04ec5c220e6ab0cc"
+  },
+  "BadOptimizations-2.4.0-1.20.1.jar": {
+    "jarName": "BadOptimizations-2.4.0-1.20.1.jar",
+    "modId": "badoptimizations",
+    "version": "2.4.0",
+    "curseForgeHash": 1241479112,
+    "modrinthHash": "d664f5e16a4ddef2a207146155716cfb299eb4f7"
+  },
+  "balm-fabric-1.20.1-7.3.37.jar": {
+    "jarName": "balm-fabric-1.20.1-7.3.37.jar",
+    "modId": "balm",
+    "version": "7.3.37",
+    "curseForgeHash": 2302307438,
+    "modrinthHash": "a3a92068cd56a1768a7ab9e1ea335275f6841422"
+  },
+  "bellsandwhistles-0.4.5+1.20.1-FABRIC.jar": {
+    "jarName": "bellsandwhistles-0.4.5+1.20.1-FABRIC.jar",
+    "modId": "bellsandwhistles",
+    "version": "0.4.5",
+    "curseForgeHash": 3096724102,
+    "modrinthHash": "70e97c2ff786b8df7f354a37442ae36f4df35dc3"
+  },
+  "betterbeds-1.3.0-1.19.3.jar": {
+    "jarName": "betterbeds-1.3.0-1.19.3.jar",
+    "modId": "betterbeds",
+    "version": "1.3.0",
+    "curseForgeHash": 1205747742,
+    "modrinthHash": "be8020ab06b679bb33f93a7e9ade8a783985eab0"
+  },
+  "bettercombat-fabric-1.9.0+1.20.1.jar": {
+    "jarName": "bettercombat-fabric-1.9.0+1.20.1.jar",
+    "modId": "bettercombat",
+    "version": "1.9.0+1.20.1",
+    "curseForgeHash": 1080572182,
+    "modrinthHash": "5a86bc3e543c764411bd20c56d1a33d7d73de26d"
+  },
+  "BetterF3-7.0.2-Fabric-1.20.1.jar": {
+    "jarName": "BetterF3-7.0.2-Fabric-1.20.1.jar",
+    "modId": "betterf3",
+    "version": "7.0.2",
+    "curseForgeHash": 833131114,
+    "modrinthHash": "ed0383ed8c68e1d1cbfc61267afee028d8a4d7fe"
+  },
+  "betterfpsdist-fabric-1.20.1-6.0.jar": {
+    "jarName": "betterfpsdist-fabric-1.20.1-6.0.jar",
+    "modId": "betterfpsdist",
+    "version": "1.20.1-6.0",
+    "curseForgeHash": 2843588956,
+    "modrinthHash": "46534d1a7d107133963f013a5f041490d8e3f160"
+  },
+  "BetterGrassify-1.4.4+fabric.1.20.1.jar": {
+    "jarName": "BetterGrassify-1.4.4+fabric.1.20.1.jar",
+    "modId": "bettergrass",
+    "version": "1.4.4+fabric.1.20.1",
+    "curseForgeHash": 512474859,
+    "modrinthHash": "76e1e92f1ed91ef31e4c70ca62186494b2683604"
+  },
+  "BetterPingDisplay-Fabric-1.20.1-1.1.1.jar": {
+    "jarName": "BetterPingDisplay-Fabric-1.20.1-1.1.1.jar",
+    "modId": "betterpingdisplay",
+    "version": "1.1.1",
+    "curseForgeHash": 711455777,
+    "modrinthHash": "c9c7a272b371dc3362cb40bfb4550f7d4be59002"
+  },
+  "bigcontraptions-1.0.jar": {
+    "jarName": "bigcontraptions-1.0.jar",
+    "modId": "bigcontraptions",
+    "version": "1.0",
+    "curseForgeHash": 1998682146,
+    "modrinthHash": "4901ada4141c0e2d760be40917ba90cf0b7d1c8c"
+  },
+  "bobby-5.0.1.1.jar": {
+    "jarName": "bobby-5.0.1.1.jar",
+    "modId": "bobby",
+    "version": "5.0.1.1",
+    "curseForgeHash": 1677612542,
+    "modrinthHash": "5089baf307286cf12a347d8e0bff404463936143"
+  },
+  "botarium-fabric-1.20.1-2.3.4.jar": {
+    "jarName": "botarium-fabric-1.20.1-2.3.4.jar",
+    "modId": "botarium",
+    "version": "2.3.4",
+    "curseForgeHash": 1689757867,
+    "modrinthHash": "20e1c12cd5e4b4127c7b20ab7e7f81e7119dbf8b"
+  },
+  "c2me-fabric-mc1.20.1-0.2.0+alpha.11.16.jar": {
+    "jarName": "c2me-fabric-mc1.20.1-0.2.0+alpha.11.16.jar",
+    "modId": "c2me",
+    "version": "0.2.0+alpha.11.16",
+    "curseForgeHash": 2436511183,
+    "modrinthHash": "94d96b5fffd9e98bd8448dcdd9e27f60511b1d29"
+  },
+  "cardinal-components-api-5.2.3.jar": {
+    "jarName": "cardinal-components-api-5.2.3.jar",
+    "modId": "cardinal-components",
+    "version": "5.2.3",
+    "curseForgeHash": 3768083891,
+    "modrinthHash": "d0d687d8fc3f367bf696fa0059bccdf0591c51f4"
+  },
+  "chatanimation-fabric-1.3.0+mc1.20.1.jar": {
+    "jarName": "chatanimation-fabric-1.3.0+mc1.20.1.jar",
+    "modId": "chatanimation",
+    "version": "1.3.0",
+    "curseForgeHash": 330592170,
+    "modrinthHash": "8c796da40ef400ecec860505bbf8db3647226787"
+  },
+  "cherishedworlds-fabric-6.1.7+1.20.1.jar": {
+    "jarName": "cherishedworlds-fabric-6.1.7+1.20.1.jar",
+    "modId": "cherishedworlds",
+    "version": "6.1.7+1.20.1",
+    "curseForgeHash": 2712528014,
+    "modrinthHash": "da9ecf9e350accf60a2f428217f336631b03d603"
+  },
+  "chunksending-fabric-1.20.1-2.8.jar": {
+    "jarName": "chunksending-fabric-1.20.1-2.8.jar",
+    "modId": "chunksending",
+    "version": "1.20.1-2.8",
+    "curseForgeHash": 1828470419,
+    "modrinthHash": "7dcbf4ad0e571fd5b86af0262197305f2067481b"
+  },
+  "Chunky-1.3.146.jar": {
+    "jarName": "Chunky-1.3.146.jar",
+    "modId": "chunky",
+    "version": "1.3.146",
+    "curseForgeHash": 970200318,
+    "modrinthHash": "b5672d69dc2b210ab2165a27afc03a424fa2b46a"
+  },
+  "citresewn-1.1.5+1.20.1.jar": {
+    "jarName": "citresewn-1.1.5+1.20.1.jar",
+    "modId": "citresewn",
+    "version": "1.1.5+1.20.1",
+    "curseForgeHash": 2484957370,
+    "modrinthHash": "80d5b5b7bd73a1af7e3ea2c3a770efd7043d399e"
+  },
+  "CleanF3-0.4.10.jar": {
+    "jarName": "CleanF3-0.4.10.jar",
+    "modId": "clean-debug",
+    "version": "0.4.10",
+    "curseForgeHash": 3973513445,
+    "modrinthHash": "e4b2e232713bfceacb7c2c6a3745fe42a40be368"
+  },
+  "Clear-Water-2.1.jar": {
+    "jarName": "Clear-Water-2.1.jar",
+    "modId": "clearwater",
+    "version": "2.1",
+    "curseForgeHash": 2590433684,
+    "modrinthHash": "6f39528f8cc605915465c8056adcbd875c2ba20d"
+  },
+  "clickadv-fabric-1.20.1-3.8.jar": {
+    "jarName": "clickadv-fabric-1.20.1-3.8.jar",
+    "modId": "clickadv",
+    "version": "1.20.1-3.8",
+    "curseForgeHash": 1341211052,
+    "modrinthHash": "4417c595b13d6ce79cb500f69631cd753fdd9357"
+  },
+  "clientcrafting-fabric-1.20.1-1.8.jar": {
+    "jarName": "clientcrafting-fabric-1.20.1-1.8.jar",
+    "modId": "clientcrafting",
+    "version": "1.20.1-1.8",
+    "curseForgeHash": 3742555593,
+    "modrinthHash": "c8fb1ebedea3ffde2ad1d4e4a3fc3041056ae185"
+  },
+  "cloth-config-11.1.136-fabric.jar": {
+    "jarName": "cloth-config-11.1.136-fabric.jar",
+    "modId": "cloth-config",
+    "version": "11.1.136",
+    "curseForgeHash": 3135011606,
+    "modrinthHash": "d5fe84a0cc9ed5c7290a76ba570e1f8716afecab"
+  },
+  "Clumps-fabric-1.20.1-12.0.0.4.jar": {
+    "jarName": "Clumps-fabric-1.20.1-12.0.0.4.jar",
+    "modId": "clumps",
+    "version": "12.0.0.4",
+    "curseForgeHash": 179162416,
+    "modrinthHash": "4a845a29ddfd40bcc4695bbbc82872c237dbbac5"
+  },
+  "codxlib-1.3.6-fabric+1.20.1.jar": {
+    "jarName": "codxlib-1.3.6-fabric+1.20.1.jar",
+    "modId": "codxlib",
+    "version": "1.3.6",
+    "curseForgeHash": 3056523766,
+    "modrinthHash": "4c4a84c3208d9e20d923e73901145b7dab35da22"
+  },
+  "collective-1.20.1-8.13.jar": {
+    "jarName": "collective-1.20.1-8.13.jar",
+    "modId": "collective",
+    "version": "8.13",
+    "curseForgeHash": 1813952632,
+    "modrinthHash": "74b917dd99cd97b2f0480628a1b56958f5e0f5ad"
+  },
+  "complexhex-fabric-1.20.1-0.1.3-beta.jar": {
+    "jarName": "complexhex-fabric-1.20.1-0.1.3-beta.jar",
+    "modId": "complexhex",
+    "version": "0.1.3-beta",
+    "curseForgeHash": 3876567370,
+    "modrinthHash": "3b67bf5140124479b09109a06516ac6034d9524f"
+  },
+  "connectivity-fabric-1.20.1-7.2.jar": {
+    "jarName": "connectivity-fabric-1.20.1-7.2.jar",
+    "modId": "connectivity",
+    "version": "1.20.1-7.2",
+    "curseForgeHash": 2123714895,
+    "modrinthHash": "19de5c3b1f4a712946b56a1bbb83d99ec75ed592"
+  },
+  "continuity-3.0.0+1.20.1.jar": {
+    "jarName": "continuity-3.0.0+1.20.1.jar",
+    "modId": "continuity",
+    "version": "3.0.0+1.20.1",
+    "curseForgeHash": 4211891507,
+    "modrinthHash": "b9b3908c93efed3da5ad7caaf733b9d5b678c85f"
+  },
+  "Controlling-fabric-1.20.1-12.0.2.jar": {
+    "jarName": "Controlling-fabric-1.20.1-12.0.2.jar",
+    "modId": "controlling",
+    "version": "12.0.2",
+    "curseForgeHash": 2424502133,
+    "modrinthHash": "8a61ca1600e33c73598530f1e208bb07081fdcd6"
+  },
+  "cooldown-coordinator-0.6.3.jar": {
+    "jarName": "cooldown-coordinator-0.6.3.jar",
+    "modId": "cooldown-coordinator",
+    "version": "0.6.3",
+    "curseForgeHash": 551396340,
+    "modrinthHash": "baae63b5aaa7161c9e662f45980d1725dbb924ed"
+  },
+  "CrashAssistant-fabric-1.19-1.21.4-1.10.24.jar": {
+    "jarName": "CrashAssistant-fabric-1.19-1.21.4-1.10.24.jar",
+    "modId": "crash_assistant",
+    "version": "1.10.24",
+    "curseForgeHash": 1812916510,
+    "modrinthHash": "c5b85ff6c7e59fed16161e7fa75b4e508cd6c7bf"
+  },
+  "create-better-villagers-1.2.5.j-Fabric-1.20.1.jar": {
+    "jarName": "create-better-villagers-1.2.5.j-Fabric-1.20.1.jar",
+    "modId": "create-better-villagers",
+    "version": "1.2.5.j-Fabric-1.20.1",
+    "curseForgeHash": 338211169,
+    "modrinthHash": "e5e7f54d5b94c9dd3d8c09bd9485e8cf0351e0c4"
+  },
+  "create-endremastered-recipes-1.2-1.20.1.jar": {
+    "jarName": "create-endremastered-recipes-1.2-1.20.1.jar",
+    "modId": "createrem",
+    "version": "1.2.0",
+    "curseForgeHash": 1365352596,
+    "modrinthHash": "e31cf37fd7aed8aabeb6318d7a3be025fd8badcb"
+  },
+  "create-fabric-6.0.8.1+build.1744-mc1.20.1.jar": {
+    "jarName": "create-fabric-6.0.8.1+build.1744-mc1.20.1.jar",
+    "modId": "create",
+    "version": "6.0.8.1+build.1744-mc1.20.1",
+    "curseForgeHash": 348258636,
+    "modrinthHash": "f750d019bc1230c8c7a8a4ccf549d1db192d7a69"
+  },
+  "create_copper_and_zinc-1.6.0-fabric-1.20.1.jar": {
+    "jarName": "create_copper_and_zinc-1.6.0-fabric-1.20.1.jar",
+    "modId": "create_copper_and_zinc",
+    "version": "1.6.0",
+    "curseForgeHash": 3416135306,
+    "modrinthHash": "6f359d079480b75e9d86e0ba09ceb9363feea82f"
+  },
+  "create_ironworks-3.5.0-fabric-1.20.1.jar": {
+    "jarName": "create_ironworks-3.5.0-fabric-1.20.1.jar",
+    "modId": "create_ironworks",
+    "version": "3.5.0",
+    "curseForgeHash": 1102883729,
+    "modrinthHash": "151ee28c788eb717df2d7c45ef9f64864909bc35"
+  },
+  "create_more_additions-1.6.0-fabric-1.20.1.jar": {
+    "jarName": "create_more_additions-1.6.0-fabric-1.20.1.jar",
+    "modId": "create_more_additions",
+    "version": "1.6.0",
+    "curseForgeHash": 1290322989,
+    "modrinthHash": "c9807024e46989f30e1a1e8f7f64387266d6a3b5"
+  },
+  "create_more_farmables-0.7-1.20.1.beta+Fabric.jar": {
+    "jarName": "create_more_farmables-0.7-1.20.1.beta+Fabric.jar",
+    "modId": "create_more_farmables",
+    "version": "0.7-1.20.1.beta+Fabric",
+    "curseForgeHash": 3430699137,
+    "modrinthHash": "d82a36e1a686a4e162b7cf267b829b4d15c4372d"
+  },
+  "create_pillagers_arise-118.28.GL-fabric-1.20.1.jar": {
+    "jarName": "create_pillagers_arise-118.28.GL-fabric-1.20.1.jar",
+    "modId": "create_pillagers_arise",
+    "version": "118.28.GL",
+    "curseForgeHash": 2740430097,
+    "modrinthHash": "52777db7a669213df0150348a09f1cef1db47e09"
+  },
+  "create_rustic_structures-1.0.0-fabric-1.20.1.jar": {
+    "jarName": "create_rustic_structures-1.0.0-fabric-1.20.1.jar",
+    "modId": "create_rustic_structures",
+    "version": "1.0.0",
+    "curseForgeHash": 3448138168,
+    "modrinthHash": "e47bd65910e926539580cc5410bd7e9cf5f8d4e0"
+  },
+  "create_simple_ore_doubling-1.5.0-fabric-1.20.1.jar": {
+    "jarName": "create_simple_ore_doubling-1.5.0-fabric-1.20.1.jar",
+    "modId": "create_simple_ore_doubling",
+    "version": "1.5.0",
+    "curseForgeHash": 1776260782,
+    "modrinthHash": "80d0c522ce13cf3d772b5c8c4938320eddf734ea"
+  },
+  "create_structures_arise-156.29.28-fabric-1.20.1.jar": {
+    "jarName": "create_structures_arise-156.29.28-fabric-1.20.1.jar",
+    "modId": "create_structures_arise",
+    "version": "156.29.28",
+    "curseForgeHash": 1583972456,
+    "modrinthHash": "501f81fd537030b4f2b2d0ac73108aefe01d8382"
+  },
+  "create_ultimate_factory-2.1.0-fabric-1.20.1.jar": {
+    "jarName": "create_ultimate_factory-2.1.0-fabric-1.20.1.jar",
+    "modId": "create_ultimate_factory",
+    "version": "2.1.0",
+    "curseForgeHash": 607668904,
+    "modrinthHash": "f1821ea3471db0c94c80a0d485e6dcbe11a6407c"
+  },
+  "createaddition-fabric+1.20.1-1.3.3.jar": {
+    "jarName": "createaddition-fabric+1.20.1-1.3.3.jar",
+    "modId": "createaddition",
+    "version": "1.3.3",
+    "curseForgeHash": 1589126013,
+    "modrinthHash": "479de7f7a3d5ff4949257bb359df882631a86b7b"
+  },
+  "createcontraptionterminals-fabric-1.20-1.2.0.jar": {
+    "jarName": "createcontraptionterminals-fabric-1.20-1.2.0.jar",
+    "modId": "createcontraptionterminals",
+    "version": "1.2.0",
+    "curseForgeHash": 2682133282,
+    "modrinthHash": "8f2f7d73584e63144f5f16068fabf3861b1bbb00"
+  },
+  "createmoreautomation-1.1.6-1.20.1.jar": {
+    "jarName": "createmoreautomation-1.1.6-1.20.1.jar",
+    "modId": "createmoreautomation",
+    "version": "1.1.6",
+    "curseForgeHash": 1714216852,
+    "modrinthHash": "e24bb130ac00237eadf52cf422486bf4149eddcb"
+  },
+  "createtransmission-1.0.4+fabric-create6-1.20.1.jar": {
+    "jarName": "createtransmission-1.0.4+fabric-create6-1.20.1.jar",
+    "modId": "createtransmission",
+    "version": "1.0.4+fabric-create6-1.20.1",
+    "curseForgeHash": 2918521582,
+    "modrinthHash": "4637731e53e75fc559b1a392af6e8ae71d2bca85"
+  },
+  "CreativeCore_FABRIC_v2.12.34_mc1.20.1.jar": {
+    "jarName": "CreativeCore_FABRIC_v2.12.34_mc1.20.1.jar",
+    "modId": "creativecore",
+    "version": "2.12.34",
+    "curseForgeHash": 207076718,
+    "modrinthHash": "d6fd7ceb95052431a01c139c9ed242aa40895fe7"
+  },
+  "cupboard-fabric-1.20.1-2.7.jar": {
+    "jarName": "cupboard-fabric-1.20.1-2.7.jar",
+    "modId": "cupboard",
+    "version": "1.20.1-2.7",
+    "curseForgeHash": 1490349908,
+    "modrinthHash": "33f853230169b03d896775cbc663e016975702d2"
+  },
+  "cwb-fabric-3.0.0+mc1.20.jar": {
+    "jarName": "cwb-fabric-3.0.0+mc1.20.jar",
+    "modId": "cubes-without-borders",
+    "version": "3.0.0+mc1.20",
+    "curseForgeHash": 4155363918,
+    "modrinthHash": "e303bca92b0724f69ce3d8cdb500fb4040e7482f"
+  },
+  "cynosure-0.1.16-fabric.jar": {
+    "jarName": "cynosure-0.1.16-fabric.jar",
+    "modId": "cynosure",
+    "version": "0.1.16",
+    "curseForgeHash": 2137906603,
+    "modrinthHash": "ae301baf5e4153920c7622aaba37f2c12cb8e765"
+  },
+  "darkness-fabric-1.2.0+mc1.20.1.jar": {
+    "jarName": "darkness-fabric-1.2.0+mc1.20.1.jar",
+    "modId": "darkness",
+    "version": "1.2.0",
+    "curseForgeHash": 3905416437,
+    "modrinthHash": "a66cd997563f49fea9a517ec614bf7f5e7c1ee0d"
+  },
+  "deltaboxlib-fabric-2.2.0+1.20.1.jar": {
+    "jarName": "deltaboxlib-fabric-2.2.0+1.20.1.jar",
+    "modId": "deltaboxlib",
+    "version": "2.2.0",
+    "curseForgeHash": 244475669,
+    "modrinthHash": "c708db41117782ae11dea52e3002f94b4e6348b7"
+  },
+  "DistantHorizons-3.2.0-b-1.20.1-fabric-forge.jar": {
+    "jarName": "DistantHorizons-3.2.0-b-1.20.1-fabric-forge.jar",
+    "modId": "distanthorizons",
+    "version": "3.2.0-b",
+    "curseForgeHash": 2787555979,
+    "modrinthHash": "5667440fdca4d4543c345c9ba6fda2dda64928ca"
+  },
+  "doubledoors-1.20.1-7.2.jar": {
+    "jarName": "doubledoors-1.20.1-7.2.jar",
+    "modId": "doubledoors",
+    "version": "7.2",
+    "curseForgeHash": 2972800135,
+    "modrinthHash": "e97abe73c78be318584623a5e5b6e311e545da31"
+  },
+  "dynamic-fps-3.11.4+minecraft-1.20.0-fabric.jar": {
+    "jarName": "dynamic-fps-3.11.4+minecraft-1.20.0-fabric.jar",
+    "modId": "dynamic_fps",
+    "version": "3.11.4",
+    "curseForgeHash": 3117500222,
+    "modrinthHash": "38196ee5bcfb3605f9bb9e52a45916b250216313"
+  },
+  "dynamickeybinds-fabric-1.20.1-0.1.2.1.jar": {
+    "jarName": "dynamickeybinds-fabric-1.20.1-0.1.2.1.jar",
+    "modId": "dynamickeybinds",
+    "version": "0.1.2.1",
+    "curseForgeHash": 128194691,
+    "modrinthHash": "3cf896297d088f512c9132551c4d88e485da80e4"
+  },
+  "emi-1.1.22+1.20.1+fabric.jar": {
+    "jarName": "emi-1.1.22+1.20.1+fabric.jar",
+    "modId": "emi",
+    "version": "1.1.22+1.20.1+fabric",
+    "curseForgeHash": 1111485060,
+    "modrinthHash": "968357a16a878d1a0a2063d1d2dfc5eb2ae3ac3b"
+  },
+  "emi_enchanting-0.1.2+1.20.1.jar": {
+    "jarName": "emi_enchanting-0.1.2+1.20.1.jar",
+    "modId": "emi_enchanting",
+    "version": "0.1.2+1.20.1",
+    "curseForgeHash": 2676756456,
+    "modrinthHash": "dbc3c4acecdce9b083cde7b91cc95e5ba57b3892"
+  },
+  "emi_loot-0.7.8+1.20.1+fabric.jar": {
+    "jarName": "emi_loot-0.7.8+1.20.1+fabric.jar",
+    "modId": "emi_loot",
+    "version": "0.7.8+1.20.1+fabric",
+    "curseForgeHash": 118392332,
+    "modrinthHash": "2019a0bbe626c0d42ebde48d9b9e803ae9505a13"
+  },
+  "emitrades-fabric-1.2.1+mc1.20.1.jar": {
+    "jarName": "emitrades-fabric-1.2.1+mc1.20.1.jar",
+    "modId": "emitrades",
+    "version": "1.2.1+mc1.20.1",
+    "curseForgeHash": 3399349697,
+    "modrinthHash": "72b51627c09e539e9f6194fc5aad862ff5f09461"
+  },
+  "enhancedblockentities-0.9+1.20.jar": {
+    "jarName": "enhancedblockentities-0.9+1.20.jar",
+    "modId": "enhancedblockentities",
+    "version": "0.9+1.20",
+    "curseForgeHash": 2842999336,
+    "modrinthHash": "61cfe50f69f8ef9e3640c0269ef158870f5b0410"
+  },
+  "entity_model_features_1.20.1-fabric-3.0.12.jar": {
+    "jarName": "entity_model_features_1.20.1-fabric-3.0.12.jar",
+    "modId": "entity_model_features",
+    "version": "3.0.12",
+    "curseForgeHash": 3143190719,
+    "modrinthHash": "9001e7e0c4a74d5f7c102e45b1fb92f5189984b1"
+  },
+  "entity_texture_features_1.20.1-fabric-7.0.9.jar": {
+    "jarName": "entity_texture_features_1.20.1-fabric-7.0.9.jar",
+    "modId": "entity_texture_features",
+    "version": "7.0.9",
+    "curseForgeHash": 1825284494,
+    "modrinthHash": "6c36f10621d1ff9ac9f615ab4bdbb74bf9c3a409"
+  },
+  "entityculling-fabric-1.9.3-mc1.20.1.jar": {
+    "jarName": "entityculling-fabric-1.9.3-mc1.20.1.jar",
+    "modId": "entityculling",
+    "version": "1.9.3",
+    "curseForgeHash": 1869317972,
+    "modrinthHash": "8a6b2d2aad750befebcce4303f2d89b449cb7404"
+  },
+  "entityculling-fabric-1.9.5-mc1.20.1.jar": {
+    "jarName": "entityculling-fabric-1.9.5-mc1.20.1.jar",
+    "modId": "entityculling",
+    "version": "1.9.5",
+    "curseForgeHash": 3473726672,
+    "modrinthHash": "d82ff7418e16ef89afa123127e3fb945983cdf70"
+  },
+  "estrogen-5.0.8+1.20.1-fabric.jar": {
+    "jarName": "estrogen-5.0.8+1.20.1-fabric.jar",
+    "modId": "estrogen",
+    "version": "5.0.8+1.20.1",
+    "curseForgeHash": 3941545471,
+    "modrinthHash": "c5172e3de883a59f44d7eb68fc5b3f60b41fb706"
+  },
+  "extra-mod-integrations-0.4.7+1.20.1.jar": {
+    "jarName": "extra-mod-integrations-0.4.7+1.20.1.jar",
+    "modId": "extra-mod-integrations",
+    "version": "0.4.7+1.20.1",
+    "curseForgeHash": 222742410,
+    "modrinthHash": "3c7c6645130f35772d81ba8a9cd70e6a85d0bbc8"
+  },
+  "eyecrushing-1.0.5.jar": {
+    "jarName": "eyecrushing-1.0.5.jar",
+    "modId": "mr_eyecrushing",
+    "version": "1.0.5",
+    "curseForgeHash": 2923608641,
+    "modrinthHash": "0f99bbf0fdca05d187f481fc2dd1a2d5e627e983"
+  },
+  "fabric-api-0.92.11+1.20.1.jar": {
+    "jarName": "fabric-api-0.92.11+1.20.1.jar",
+    "modId": "fabric-api",
+    "version": "0.92.11+1.20.1",
+    "curseForgeHash": 1475097619,
+    "modrinthHash": "2824689367eec2b52c6085e968343751137e66bf"
+  },
+  "fabric-end-remastered-5.2.4.jar": {
+    "jarName": "fabric-end-remastered-5.2.4.jar",
+    "modId": "endrem",
+    "version": "5.2.4",
+    "curseForgeHash": 3753271338,
+    "modrinthHash": "815834a73e893f6520ea2d12e6b1e3397a1b65b2"
+  },
+  "fabric-language-kotlin-1.13.7+kotlin.2.2.21.jar": {
+    "jarName": "fabric-language-kotlin-1.13.7+kotlin.2.2.21.jar",
+    "modId": "fabric-language-kotlin",
+    "version": "1.13.7+kotlin.2.2.21",
+    "curseForgeHash": 577695437,
+    "modrinthHash": "ab71e8daf9a2d529204b5c28b3801713d22f3d46"
+  },
+  "fabric-language-kotlin-1.13.9+kotlin.2.3.10.jar": {
+    "jarName": "fabric-language-kotlin-1.13.9+kotlin.2.3.10.jar",
+    "modId": "fabric-language-kotlin",
+    "version": "1.13.9+kotlin.2.3.10",
+    "curseForgeHash": 3487618919,
+    "modrinthHash": "20b2200961e11994595ebb2d5f6624f232d13751"
+  },
+  "fabricskyboxes-0.7.3+mc1.20.1.jar": {
+    "jarName": "fabricskyboxes-0.7.3+mc1.20.1.jar",
+    "modId": "fabricskyboxes",
+    "version": "0.7.3+mc1.20.1",
+    "curseForgeHash": 108573648,
+    "modrinthHash": "31a13b9ca0a500b4caad993ec42e1199142d86d1"
+  },
+  "fabrishot-1.10.1.jar": {
+    "jarName": "fabrishot-1.10.1.jar",
+    "modId": "fabrishot",
+    "version": "1.10.1",
+    "curseForgeHash": 3005643044,
+    "modrinthHash": "715edb014f9c41fed4fb1c4ba32d493916f7d89a"
+  },
+  "fast-hoppers-0.2.2.jar": {
+    "jarName": "fast-hoppers-0.2.2.jar",
+    "modId": "fast-hoppers",
+    "version": "0.2.2",
+    "curseForgeHash": 1189434234,
+    "modrinthHash": "19250a7d67775090bae4a8a8480a48a614e51ccd"
+  },
+  "fastasyncworldsave-fabric-1.20.1-2.6.jar": {
+    "jarName": "fastasyncworldsave-fabric-1.20.1-2.6.jar",
+    "modId": "fastasyncworldsave",
+    "version": "1.20.1-2.6",
+    "curseForgeHash": 1335823687,
+    "modrinthHash": "eed28a3850a5feb6bcf018a02fc48d8bd36851c0"
+  },
+  "fastback-0.15.6+1.20.1-fabric.jar": {
+    "jarName": "fastback-0.15.6+1.20.1-fabric.jar",
+    "modId": "fastback",
+    "version": "0.15.6+1.20.1-fabric",
+    "curseForgeHash": 2458366004,
+    "modrinthHash": "fd3f53f59a24e3b8df4d4e2c4b9f0ad89fd29218"
+  },
+  "fastersmelting_mod-1.1-1.20.1.jar": {
+    "jarName": "fastersmelting_mod-1.1-1.20.1.jar",
+    "modId": "tutorial_mod",
+    "version": "1.1-1.20.1",
+    "curseForgeHash": 331499897,
+    "modrinthHash": "3f8c8a86e41324ee664c363985b1906015230eed"
+  },
+  "fastpaintings-1.20-1.2.7-fabric.jar": {
+    "jarName": "fastpaintings-1.20-1.2.7-fabric.jar",
+    "modId": "fastpaintings",
+    "version": "1.20-1.2.7",
+    "curseForgeHash": 500536338,
+    "modrinthHash": "cc967836211a3e3b511486670bba712aab43df91"
+  },
+  "Female-Gender-Mod-fabric-1.20-3.0.1.jar": {
+    "jarName": "Female-Gender-Mod-fabric-1.20-3.0.1.jar",
+    "modId": "wildfire_gender",
+    "version": "1.20-3.0.1",
+    "curseForgeHash": 2824592572,
+    "modrinthHash": "0dcb15cc3a05f6c2f006ec33420d6f4df17643b2"
+  },
+  "ferritecore-6.0.1-fabric.jar": {
+    "jarName": "ferritecore-6.0.1-fabric.jar",
+    "modId": "ferritecore",
+    "version": "6.0.1",
+    "curseForgeHash": 2896907526,
+    "modrinthHash": "8fa3b84fc5860dbc30fdf8cced02af68dffcf3fa"
+  },
+  "ForgeConfigAPIPort-v8.0.3-1.20.1-Fabric.jar": {
+    "jarName": "ForgeConfigAPIPort-v8.0.3-1.20.1-Fabric.jar",
+    "modId": "forgeconfigapiport",
+    "version": "8.0.3",
+    "curseForgeHash": 2938757620,
+    "modrinthHash": "41f146d16a37f62e84e60cab226058d1a87f9cec"
+  },
+  "framework-fabric-1.20.1-0.8.0.jar": {
+    "jarName": "framework-fabric-1.20.1-0.8.0.jar",
+    "modId": "framework",
+    "version": "0.8.0",
+    "curseForgeHash": 180329781,
+    "modrinthHash": "e7e5ef024c2e8f9cdbae960a31de972f405d47e7"
+  },
+  "fsb-interop-1.3.6+mc1.20.1-build.50.jar": {
+    "jarName": "fsb-interop-1.3.6+mc1.20.1-build.50.jar",
+    "modId": "fsb-interop",
+    "version": "1.3.6+mc1.20.1-build.50",
+    "curseForgeHash": 3958491872,
+    "modrinthHash": "4ead20a0528788f36d4a7e38d1ebfec35218387e"
+  },
+  "ftb-library-fabric-2001.2.11.jar": {
+    "jarName": "ftb-library-fabric-2001.2.11.jar",
+    "modId": "ftblibrary",
+    "version": "2001.2.11",
+    "curseForgeHash": 1100694313,
+    "modrinthHash": "936c76fea63c52cf018f9e4313512adc866f2d6b"
+  },
+  "ftb-ultimine-fabric-2001.1.7.jar": {
+    "jarName": "ftb-ultimine-fabric-2001.1.7.jar",
+    "modId": "ftbultimine",
+    "version": "2001.1.7",
+    "curseForgeHash": 1702155113,
+    "modrinthHash": "416c3af27ade2481cb7c2e2f82da6e1e1a022352"
+  },
+  "fzzy_config-0.7.3+1.20.1.jar": {
+    "jarName": "fzzy_config-0.7.3+1.20.1.jar",
+    "modId": "fzzy_config",
+    "version": "0.7.3+1.20.1",
+    "curseForgeHash": 2561393260,
+    "modrinthHash": "6f0b9799863fdb2cf183f6dc2cc31aa5fb059b05"
+  },
+  "geckolib-fabric-1.20.1-4.8.4.jar": {
+    "jarName": "geckolib-fabric-1.20.1-4.8.4.jar",
+    "modId": "geckolib",
+    "version": "4.8.4",
+    "curseForgeHash": 2644031174,
+    "modrinthHash": "c9a5016380d6d17134bc7322f4d67d6e9cbf4c68"
+  },
+  "getittogetherdrops-fabric-1.20-1.3.1.jar": {
+    "jarName": "getittogetherdrops-fabric-1.20-1.3.1.jar",
+    "modId": "getittogetherdrops",
+    "version": "fabric-1.20-1.3.1",
+    "curseForgeHash": 2054596981,
+    "modrinthHash": "cdf7f844b1d710cabb41eed13f66b3aab75aaaee"
+  },
+  "gpumemleakfix-fabric-1.20.1-1.8.jar": {
+    "jarName": "gpumemleakfix-fabric-1.20.1-1.8.jar",
+    "modId": "gpumemleakfix",
+    "version": "1.20.1-1.8",
+    "curseForgeHash": 526995611,
+    "modrinthHash": "f3cda542199d4344c317c464256a2a499a596431"
+  },
+  "gravestones-v1.15.jar": {
+    "jarName": "gravestones-v1.15.jar",
+    "modId": "gravestones",
+    "version": "v1.15",
+    "curseForgeHash": 2541807377,
+    "modrinthHash": "94c2fd5291c0ccf9f9bce7c0f6093df69b2cc18f"
+  },
+  "gravity-changer-1.1.2+mc1.20.1.jar": {
+    "jarName": "gravity-changer-1.1.2+mc1.20.1.jar",
+    "modId": "gravity_changer_q",
+    "version": "1.1.2",
+    "curseForgeHash": 2108996543,
+    "modrinthHash": "a54d63fa622c3ab9b37d1a97406f60a1bab6ef22"
+  },
+  "HeldItemTooltips-v8.0.0-1.20.1-Fabric.jar": {
+    "jarName": "HeldItemTooltips-v8.0.0-1.20.1-Fabric.jar",
+    "modId": "helditemtooltips",
+    "version": "8.0.0",
+    "curseForgeHash": 4193245069,
+    "modrinthHash": "618b0a28702249a4ad906069f2aef8e7f1d2473c"
+  },
+  "hex-shadowing-1.1.0.jar": {
+    "jarName": "hex-shadowing-1.1.0.jar",
+    "modId": "hexshadowing",
+    "version": "1.1.0",
+    "curseForgeHash": 1281035722,
+    "modrinthHash": "0a9cbb1fe4204e7e29ffebcd9df2339c1f2b1e37"
+  },
+  "hex-spellwheel-fabric-1.1.1.jar": {
+    "jarName": "hex-spellwheel-fabric-1.1.1.jar",
+    "modId": "spellwheel",
+    "version": "1.1.1",
+    "curseForgeHash": 4148478468,
+    "modrinthHash": "5bc35fb70b619a2ad3278a050d747fac24b41aae"
+  },
+  "hex_machina-1.0.1.jar": {
+    "jarName": "hex_machina-1.0.1.jar",
+    "modId": "hex_machina",
+    "version": "1.0.1",
+    "curseForgeHash": 1602804730,
+    "modrinthHash": "697e2bb82db6ef09a819a9367b024e87c08e678f"
+  },
+  "hexal-fabric-1.20.1-0.3.1.jar": {
+    "jarName": "hexal-fabric-1.20.1-0.3.1.jar",
+    "modId": "hexal",
+    "version": "0.3.1",
+    "curseForgeHash": 4105485819,
+    "modrinthHash": "ededaa711121a7c66b45905133b351b443df5d41"
+  },
+  "hexcassettes-1.1.4.jar": {
+    "jarName": "hexcassettes-1.1.4.jar",
+    "modId": "hexcassettes",
+    "version": "1.1.4",
+    "curseForgeHash": 1197065700,
+    "modrinthHash": "fe874e1d44fe4af768f1fd99763b270a2ef8c910"
+  },
+  "hexcasting-fabric-1.20.1-0.11.3.jar": {
+    "jarName": "hexcasting-fabric-1.20.1-0.11.3.jar",
+    "modId": "hexcasting",
+    "version": "0.11.3",
+    "curseForgeHash": 2276563094,
+    "modrinthHash": "66e7a27e6c39cc5e2d0d7496f190835f95ab7420"
+  },
+  "hexcasting-media-display-1.1.0.jar": {
+    "jarName": "hexcasting-media-display-1.1.0.jar",
+    "modId": "hexcasting-media-display",
+    "version": "1.1.0",
+    "curseForgeHash": 54007847,
+    "modrinthHash": "0d04ca9b4bd1af566f8b4c475ece4291e5d7f44d"
+  },
+  "hexcellular-1.1.1.jar": {
+    "jarName": "hexcellular-1.1.1.jar",
+    "modId": "hexcellular",
+    "version": "1.1.1",
+    "curseForgeHash": 1495429130,
+    "modrinthHash": "50d36db038fa2d885f79831ba5fa1437151dd5cb"
+  },
+  "hexchanting-1.2.0.jar": {
+    "jarName": "hexchanting-1.2.0.jar",
+    "modId": "hexchanting",
+    "version": "1.2.0",
+    "curseForgeHash": 562416027,
+    "modrinthHash": "a75586333ecc4bb6cd2cd10647e1e1e9d5ee7066"
+  },
+  "hexecuteif-fabric-1.0.0+1.20.1.jar": {
+    "jarName": "hexecuteif-fabric-1.0.0+1.20.1.jar",
+    "modId": "hexecuteif",
+    "version": "1.0.0+1.20.1",
+    "curseForgeHash": 3648141146,
+    "modrinthHash": "4af17981e0f2e5c7c19a316d5207d7841c70b899"
+  },
+  "hexed-0.8.1H.jar": {
+    "jarName": "hexed-0.8.1H.jar",
+    "modId": "hexed",
+    "version": "0.8.1H",
+    "curseForgeHash": 468993714,
+    "modrinthHash": "9b7c1678d3e5e9b57785466884eeb18941f36dfc"
+  },
+  "hexFlow-fabric-1.20.1-0.5.1.1.jar": {
+    "jarName": "hexFlow-fabric-1.20.1-0.5.1.1.jar",
+    "modId": "hexflow",
+    "version": "1.20.1-0.5.1.1",
+    "curseForgeHash": 3094258155,
+    "modrinthHash": "249b0f0273dafb99aadd0d47d093432db8106e0e"
+  },
+  "hexgender-fabric-1.0.4.jar": {
+    "jarName": "hexgender-fabric-1.0.4.jar",
+    "modId": "hexgender",
+    "version": "1.0.4",
+    "curseForgeHash": 3833414455,
+    "modrinthHash": "d128ffccb4b8872cf4fea0a0d9b5c3e2e3b58809"
+  },
+  "hexical-1.5.0.jar": {
+    "jarName": "hexical-1.5.0.jar",
+    "modId": "hexical",
+    "version": "1.5.0",
+    "curseForgeHash": 3009405807,
+    "modrinthHash": "b1f59b347099ffef93540f4cafd532017858eeaa"
+  },
+  "hexkeys-fabric-1.20.1-0.1.6.jar": {
+    "jarName": "hexkeys-fabric-1.20.1-0.1.6.jar",
+    "modId": "hexkeys",
+    "version": "0.1.6",
+    "curseForgeHash": 2304757913,
+    "modrinthHash": "1e31257a03f2f13ef05f2a3cb1e11ce544193718"
+  },
+  "hexlands-fabric-1.20-5.0.0.jar": {
+    "jarName": "hexlands-fabric-1.20-5.0.0.jar",
+    "modId": "hexlands",
+    "version": "5.0.0",
+    "curseForgeHash": 3167254998,
+    "modrinthHash": "6728622db6152b3fb056036ee0586284bba396b5"
+  },
+  "hexmapping-fabric-1.20.1-0.0.4.jar": {
+    "jarName": "hexmapping-fabric-1.20.1-0.0.4.jar",
+    "modId": "hexmapping",
+    "version": "0.0.4",
+    "curseForgeHash": 3588372523,
+    "modrinthHash": "160c028295144cea695c506436642567a01b2b46"
+  },
+  "hexodus-1.0.0.jar": {
+    "jarName": "hexodus-1.0.0.jar",
+    "modId": "hexodus",
+    "version": "1.0.0",
+    "curseForgeHash": 1341418931,
+    "modrinthHash": "49aa87f16c4f72591ac601ffc6a9fb3091b0180f"
+  },
+  "HexOverpowered-fabric-1.20.1-0.11.7.jar": {
+    "jarName": "HexOverpowered-fabric-1.20.1-0.11.7.jar",
+    "modId": "hexoverpowered",
+    "version": "1.20.1-0.11.7",
+    "curseForgeHash": 2408285984,
+    "modrinthHash": "7edff3c31422aeff7cc00a89cdf1faf5ee74a16b"
+  },
+  "hexParse-fabric-1.20.1-1.11.2.jar": {
+    "jarName": "hexParse-fabric-1.20.1-1.11.2.jar",
+    "modId": "hexparse",
+    "version": "1.20.1-1.11.2",
+    "curseForgeHash": 2900380914,
+    "modrinthHash": "af2118204e40f7a60066b4772741d91e791776a9"
+  },
+  "hexpigmentplus-1.7.2.jar": {
+    "jarName": "hexpigmentplus-1.7.2.jar",
+    "modId": "hexpigmentplus",
+    "version": "1.7.2",
+    "curseForgeHash": 418035712,
+    "modrinthHash": "bd05fc4d6c01c5af2e9adb7658b1aed4f0ace097"
+  },
+  "hexportation-fabric-1.20.1-0.0.3.jar": {
+    "jarName": "hexportation-fabric-1.20.1-0.0.3.jar",
+    "modId": "hexportation",
+    "version": "0.0.3",
+    "curseForgeHash": 152238575,
+    "modrinthHash": "cc679496f938f022940a0a62e5e7874bce7186f5"
+  },
+  "hexpose-3.0.0.jar": {
+    "jarName": "hexpose-3.0.0.jar",
+    "modId": "hexpose",
+    "version": "3.0.0",
+    "curseForgeHash": 3714622236,
+    "modrinthHash": "1092e05c0301632bf340c5ae9de845af73ea09c6"
+  },
+  "hexsbm-0.2.2.jar": {
+    "jarName": "hexsbm-0.2.2.jar",
+    "modId": "hexsbm",
+    "version": "0.2.2",
+    "curseForgeHash": 3035885458,
+    "modrinthHash": "954a00345230287251d5d588fe0ed57c417ed2ff"
+  },
+  "hexstruction-fabric-1.3.1+1.20.1.jar": {
+    "jarName": "hexstruction-fabric-1.3.1+1.20.1.jar",
+    "modId": "hexstruction",
+    "version": "1.3.1+1.20.1-SNAPSHOT",
+    "curseForgeHash": 2537757415,
+    "modrinthHash": "2b55807aecada9e8e17ad7e9d251adcbeb8e897e"
+  },
+  "hextended-fabric-1.20.1-2.0.1.jar": {
+    "jarName": "hextended-fabric-1.20.1-2.0.1.jar",
+    "modId": "hextended",
+    "version": "2.0.1",
+    "curseForgeHash": 3329072834,
+    "modrinthHash": "f7722a5b18251a0ad0ba5abcc85ec782bf0821a4"
+  },
+  "hexthingy-1.0.1.jar": {
+    "jarName": "hexthingy-1.0.1.jar",
+    "modId": "hexthingy",
+    "version": "1.0.1",
+    "curseForgeHash": 1115773562,
+    "modrinthHash": "7d8b612205871f477e33c760a52d28747c868605"
+  },
+  "hextra-1.2.0.jar": {
+    "jarName": "hextra-1.2.0.jar",
+    "modId": "hextra",
+    "version": "1.2.0",
+    "curseForgeHash": 119507088,
+    "modrinthHash": "94877830ab561a3d9bd348748c921d0bff20177e"
+  },
+  "hextrogen-1.1.0.jar": {
+    "jarName": "hextrogen-1.1.0.jar",
+    "modId": "hextrogen",
+    "version": "1.1.0",
+    "curseForgeHash": 3262928572,
+    "modrinthHash": "b2afae7e15063ef1ac8f7f2513ea1f91de3606bb"
+  },
+  "hextweaks-5.3.3.jar": {
+    "jarName": "hextweaks-5.3.3.jar",
+    "modId": "hextweaks",
+    "version": "5.3.3",
+    "curseForgeHash": 298813436,
+    "modrinthHash": "daba4135f632e8840aac1c252596f979659334cf"
+  },
+  "hexweb-fabric-1.1.0.jar": {
+    "jarName": "hexweb-fabric-1.1.0.jar",
+    "modId": "hexweb",
+    "version": "1.1.0",
+    "curseForgeHash": 2476075609,
+    "modrinthHash": "dae35455889ecd897cda387fde0fb7e9839d4727"
+  },
+  "hexxy-dimensions-1.3.0.jar": {
+    "jarName": "hexxy-dimensions-1.3.0.jar",
+    "modId": "hexxy-dimensions",
+    "version": "1.3.0",
+    "curseForgeHash": 2367106190,
+    "modrinthHash": "d3dd7add9ec0c7ce54b141b3252c9ee8c8c35c1a"
+  },
+  "hexxyplanes-fabric-0.2.1+1.20.1.jar": {
+    "jarName": "hexxyplanes-fabric-0.2.1+1.20.1.jar",
+    "modId": "hexxyplanes",
+    "version": "0.2.1+1.20.1",
+    "curseForgeHash": 1509345583,
+    "modrinthHash": "360fb8d3d5bfbe803637524eb9f80162ebdbcaa4"
+  },
+  "ImmediatelyFast-Fabric-1.5.2+1.20.4.jar": {
+    "jarName": "ImmediatelyFast-Fabric-1.5.2+1.20.4.jar",
+    "modId": "immediatelyfast",
+    "version": "1.5.2+1.20.4",
+    "curseForgeHash": 3695771170,
+    "modrinthHash": "492698415c738fde85c6e36e2c7265e25c14e2e7"
+  },
+  "ImmediatelyFast-Fabric-1.5.4+1.20.4.jar": {
+    "jarName": "ImmediatelyFast-Fabric-1.5.4+1.20.4.jar",
+    "modId": "immediatelyfast",
+    "version": "1.5.4+1.20.4",
+    "curseForgeHash": 3354140996,
+    "modrinthHash": "bb9e7a507bb7a442cba451d79b5c1fde74aea07c"
+  },
+  "indium-1.0.36+mc1.20.1.jar": {
+    "jarName": "indium-1.0.36+mc1.20.1.jar",
+    "modId": "indium",
+    "version": "1.0.36+mc1.20.1",
+    "curseForgeHash": 1094098662,
+    "modrinthHash": "d824614e7a173d273167969f427702f51846aca7"
+  },
+  "inline-fabric-1.20.1-1.0.1.jar": {
+    "jarName": "inline-fabric-1.20.1-1.0.1.jar",
+    "modId": "inline",
+    "version": "1.20.1-1.0.1",
+    "curseForgeHash": 2588443459,
+    "modrinthHash": "87165dfd05aa4261c1a77242205b3680364229cc"
+  },
+  "InventoryProfilesNext-fabric-1.20-1.10.20.jar": {
+    "jarName": "InventoryProfilesNext-fabric-1.20-1.10.20.jar",
+    "modId": "inventoryprofilesnext",
+    "version": "1.10.20",
+    "curseForgeHash": 1565162827,
+    "modrinthHash": "e45676c4193d69b0eb0ebdb7881a6daeb36a9b5e"
+  },
+  "ioticblocks-fabric-1.0.2+1.20.1.jar": {
+    "jarName": "ioticblocks-fabric-1.0.2+1.20.1.jar",
+    "modId": "ioticblocks",
+    "version": "1.0.2+1.20.1",
+    "curseForgeHash": 1392666577,
+    "modrinthHash": "fb6320daa2ebdb50fcd89db438f5dbd4a3486b29"
+  },
+  "iris-1.7.6+mc1.20.1.jar": {
+    "jarName": "iris-1.7.6+mc1.20.1.jar",
+    "modId": "iris",
+    "version": "1.7.6+mc1.20.1",
+    "curseForgeHash": 3034512682,
+    "modrinthHash": "880c0b9ce38bb4997645793407c1801df83f4233"
+  },
+  "ItemPhysic_FABRIC_v1.8.13_mc1.20.1.jar": {
+    "jarName": "ItemPhysic_FABRIC_v1.8.13_mc1.20.1.jar",
+    "modId": "itemphysic",
+    "version": "1.8.13",
+    "curseForgeHash": 2441633267,
+    "modrinthHash": "908b14f9c0294bf382a66258d3cc660bad835a4d"
+  },
+  "Jade-1.20-Fabric-11.13.1.jar": {
+    "jarName": "Jade-1.20-Fabric-11.13.1.jar",
+    "modId": "jade",
+    "version": "11.13.1+fabric",
+    "curseForgeHash": 3330805815,
+    "modrinthHash": "511ff9de2b9322089e769433f8613f3ac16bdade"
+  },
+  "jei-1.20.1-fabric-15.20.0.112.jar": {
+    "jarName": "jei-1.20.1-fabric-15.20.0.112.jar",
+    "modId": "jei",
+    "version": "15.20.0.112",
+    "curseForgeHash": 1320818961,
+    "modrinthHash": "10ca1f38676a958d2be1d0fb587bab44e26b4656"
+  },
+  "journeymap-fabric-1.20.1-6.0.0.jar": {
+    "jarName": "journeymap-fabric-1.20.1-6.0.0.jar",
+    "modId": "journeymap",
+    "version": "1.20.1-6.0.0",
+    "curseForgeHash": 1020726090,
+    "modrinthHash": "874ad00fd22a8f1985c4c4288a73e975fc740269"
+  },
+  "JustEnoughProfessions-fabric-1.20.1-3.0.1.jar": {
+    "jarName": "JustEnoughProfessions-fabric-1.20.1-3.0.1.jar",
+    "modId": "justenoughprofessions",
+    "version": "3.0.1",
+    "curseForgeHash": 422905665,
+    "modrinthHash": "a627f96d8d184574772cf9bc92f5fe5c0f5021ae"
+  },
+  "JustEnoughResources-Fabric-1.20.1-1.4.0.247.jar": {
+    "jarName": "JustEnoughResources-Fabric-1.20.1-1.4.0.247.jar",
+    "modId": "jeresources",
+    "version": "1.4.0.247",
+    "curseForgeHash": 3049244869,
+    "modrinthHash": "5377fa98f9591b33092e4c7a6f6ba773365928a8"
+  },
+  "konkrete_fabric_1.8.1_MC_1.20.1.jar": {
+    "jarName": "konkrete_fabric_1.8.1_MC_1.20.1.jar",
+    "modId": "konkrete",
+    "version": "1.8.1",
+    "curseForgeHash": 4099407528,
+    "modrinthHash": "38d3201d95a08bdeb12a8cd3687c6d0b8f5e7f3d"
+  },
+  "krypton-0.2.3.jar": {
+    "jarName": "krypton-0.2.3.jar",
+    "modId": "krypton",
+    "version": "0.2.3",
+    "curseForgeHash": 2515349463,
+    "modrinthHash": "4d499819effd8afe811e5d93952fcc46765a00df"
+  },
+  "lazy-language-loader-0.3.3.jar": {
+    "jarName": "lazy-language-loader-0.3.3.jar",
+    "modId": "lazy-language-loader",
+    "version": "0.3.3",
+    "curseForgeHash": 3948337493,
+    "modrinthHash": "6273d4bfd443d5f8ce9b039602da5f6fb9107f62"
+  },
+  "lazydfu-0.1.3.jar": {
+    "jarName": "lazydfu-0.1.3.jar",
+    "modId": "lazydfu",
+    "version": "0.1.3",
+    "curseForgeHash": 3840006803,
+    "modrinthHash": "0dfa8b03ed408fb7fdada29e01cfebba02af1049"
+  },
+  "leaky-fabric-1.20.1-2.1.jar": {
+    "jarName": "leaky-fabric-1.20.1-2.1.jar",
+    "modId": "leaky",
+    "version": "1.20.1-2.1",
+    "curseForgeHash": 537455393,
+    "modrinthHash": "5de4ca1e51d79e1b4685d2ceacff71f069afa1a1"
+  },
+  "letmedespawn-1.20.x-fabric-1.5.0.jar": {
+    "jarName": "letmedespawn-1.20.x-fabric-1.5.0.jar",
+    "modId": "letmedespawn",
+    "version": "1.5.0",
+    "curseForgeHash": 1086850125,
+    "modrinthHash": "49537044b774743cd37a834567204f7662a5329c"
+  },
+  "libIPN-fabric-1.20-4.0.2.jar": {
+    "jarName": "libIPN-fabric-1.20-4.0.2.jar",
+    "modId": "libipn",
+    "version": "4.0.2",
+    "curseForgeHash": 4069206751,
+    "modrinthHash": "c8c4d93037efb226b6bd3264e33df4c010cb111b"
+  },
+  "lithium-fabric-mc1.20.1-0.11.3.jar": {
+    "jarName": "lithium-fabric-mc1.20.1-0.11.3.jar",
+    "modId": "lithium",
+    "version": "0.11.3",
+    "curseForgeHash": 2860007105,
+    "modrinthHash": "7dc706d892b4c7cff0f7648e6b6256a64c3abec2"
+  },
+  "lithium-fabric-mc1.20.1-0.11.4.jar": {
+    "jarName": "lithium-fabric-mc1.20.1-0.11.4.jar",
+    "modId": "lithium",
+    "version": "0.11.4",
+    "curseForgeHash": 3262693254,
+    "modrinthHash": "048227ed60a3005cf9fa55880dfe0cf20b0ba680"
+  },
+  "lithostitched-fabric-1.20.1-1.4.11.jar": {
+    "jarName": "lithostitched-fabric-1.20.1-1.4.11.jar",
+    "modId": "lithostitched",
+    "version": "1.4.11",
+    "curseForgeHash": 699495533,
+    "modrinthHash": "c5e75450633aa9f79f2023e897c2726ba5f8d808"
+  },
+  "lootintegrations-fabric-1.20.1-4.7.jar": {
+    "jarName": "lootintegrations-fabric-1.20.1-4.7.jar",
+    "modId": "lootintegrations",
+    "version": "1.20.1-4.7",
+    "curseForgeHash": 1207633243,
+    "modrinthHash": "7d8bdb6c9613f9b5b4ea2623f402c17a6d12bdb8"
+  },
+  "memoryleakfix-fabric-1.17+-1.1.5.jar": {
+    "jarName": "memoryleakfix-fabric-1.17+-1.1.5.jar",
+    "modId": "memoryleakfix",
+    "version": "1.1.5",
+    "curseForgeHash": 753446388,
+    "modrinthHash": "784bbbe9c64ac9d3d4ad19786c02291e607fcf4e"
+  },
+  "memorysettings-fabric-1.20.1-5.9.jar": {
+    "jarName": "memorysettings-fabric-1.20.1-5.9.jar",
+    "modId": "memorysettings",
+    "version": "1.20.1-5.9",
+    "curseForgeHash": 1434728629,
+    "modrinthHash": "38e3f890d743b71d48f749fba8bcdd618209ef47"
+  },
+  "midnightlib-fabric-1.9.2+1.20.1.jar": {
+    "jarName": "midnightlib-fabric-1.9.2+1.20.1.jar",
+    "modId": "midnightlib",
+    "version": "1.9.2",
+    "curseForgeHash": 1659521960,
+    "modrinthHash": "40abb8a47d30f387a3c2110fc23ea0c364034c09"
+  },
+  "minihex-1.0.0.jar": {
+    "jarName": "minihex-1.0.0.jar",
+    "modId": "minihex",
+    "version": "1.0.0",
+    "curseForgeHash": 3863890978,
+    "modrinthHash": "dbe7195cc7e76480068662cb1e5f022c7816ce2a"
+  },
+  "modernfix-fabric-5.25.1+mc1.20.1.jar": {
+    "jarName": "modernfix-fabric-5.25.1+mc1.20.1.jar",
+    "modId": "modernfix",
+    "version": "5.25.1+mc1.20.1",
+    "curseForgeHash": 3771158278,
+    "modrinthHash": "7c9897fc5f5252161868b4f60b0cfbe58441a440"
+  },
+  "modernfix-fabric-5.25.2+mc1.20.1.jar": {
+    "jarName": "modernfix-fabric-5.25.2+mc1.20.1.jar",
+    "modId": "modernfix",
+    "version": "5.25.2+mc1.20.1",
+    "curseForgeHash": 3161076511,
+    "modrinthHash": "be03b9eb570c1e9df7593e68623f0fecbd039460"
+  },
+  "modmenu-7.2.2.jar": {
+    "jarName": "modmenu-7.2.2.jar",
+    "modId": "modmenu",
+    "version": "7.2.2",
+    "curseForgeHash": 2167359578,
+    "modrinthHash": "099c68feeb74887cbbbd8ce9a27c6123804a2c5a"
+  },
+  "molten_metals-1.20.1-0.1.4-fabric.jar": {
+    "jarName": "molten_metals-1.20.1-0.1.4-fabric.jar",
+    "modId": "molten_metals",
+    "version": "1.20.1-0.1.4",
+    "curseForgeHash": 2309311427,
+    "modrinthHash": "3fb57983da10b3061892cfcabe12fdecec76a797"
+  },
+  "moonlight-1.20-2.16.15-fabric.jar": {
+    "jarName": "moonlight-1.20-2.16.15-fabric.jar",
+    "modId": "moonlight",
+    "version": "1.20-2.16.15",
+    "curseForgeHash": 391761468,
+    "modrinthHash": "bfd9c4cc99e96b696cf779c74b6010666875b99d"
+  },
+  "moreculling-1.20.1-0.24.5.jar": {
+    "jarName": "moreculling-1.20.1-0.24.5.jar",
+    "modId": "moreculling",
+    "version": "1.20.1-0.24.5",
+    "curseForgeHash": 3962853099,
+    "modrinthHash": "5110436d5f7867033744d2c065c44986730d79aa"
+  },
+  "moreculling-1.20.4-0.21.0.jar": {
+    "jarName": "moreculling-1.20.4-0.21.0.jar",
+    "modId": "moreculling",
+    "version": "1.20.4-0.21.0",
+    "curseForgeHash": 3188129729,
+    "modrinthHash": "8d0dbf74e8500fd4279b5b0be11ee898208ce07a"
+  },
+  "moreiotas-fabric-1.20.1-0.1.2.jar": {
+    "jarName": "moreiotas-fabric-1.20.1-0.1.2.jar",
+    "modId": "moreiotas",
+    "version": "0.1.2",
+    "curseForgeHash": 2246434136,
+    "modrinthHash": "b706984693188c30df737a109be4420ebaaf84a3"
+  },
+  "MouseTweaks-fabric-mc1.20-2.26.jar": {
+    "jarName": "MouseTweaks-fabric-mc1.20-2.26.jar",
+    "modId": "mousetweaks",
+    "version": "2.26",
+    "curseForgeHash": 3496890947,
+    "modrinthHash": "6a6b977e671b1ab625e740fc70fb5300c21bb841"
+  },
+  "music_player-fabric-1.20.1-2.7.0.349.jar": {
+    "jarName": "music_player-fabric-1.20.1-2.7.0.349.jar",
+    "modId": "musicplayer",
+    "version": "2.7.0.349",
+    "curseForgeHash": 2401852054,
+    "modrinthHash": "d0a64c17937d383f5ec521ae5c2d77ad32ec2fcb"
+  },
+  "musicbox-fabric-2.0.2+1.20.1.jar": {
+    "jarName": "musicbox-fabric-2.0.2+1.20.1.jar",
+    "modId": "musicbox",
+    "version": "2.0.2",
+    "curseForgeHash": 519336126,
+    "modrinthHash": "338ad75f04e9760f0d6d58812dabcc5bb0585b94"
+  },
+  "NaturesCompass-1.20.1-2.2.3-fabric.jar": {
+    "jarName": "NaturesCompass-1.20.1-2.2.3-fabric.jar",
+    "modId": "naturescompass",
+    "version": "1.20.1-2.2.3-fabric",
+    "curseForgeHash": 2947477589,
+    "modrinthHash": "0734579799a17b9662b833cc21399521b09161ff"
+  },
+  "no-telemetry-1.10.0.jar": {
+    "jarName": "no-telemetry-1.10.0.jar",
+    "modId": "no-telemetry",
+    "version": "1.10.0",
+    "curseForgeHash": 1708282148,
+    "modrinthHash": "3d52342f5825d01dda6661ef7116cdbacbe49746"
+  },
+  "notenoughanimations-fabric-1.12.4-mc1.20.1.jar": {
+    "jarName": "notenoughanimations-fabric-1.12.4-mc1.20.1.jar",
+    "modId": "notenoughanimations",
+    "version": "1.12.4",
+    "curseForgeHash": 1220052167,
+    "modrinthHash": "220aea191b2fc5045ff7121b07aedbe00e2ff4c6"
+  },
+  "optigui-2.1.7.jar": {
+    "jarName": "optigui-2.1.7.jar",
+    "modId": "optigui",
+    "version": "2.1.7",
+    "curseForgeHash": 555467875,
+    "modrinthHash": "47040b4c65b6381ca61bc3af61fee4df279b5eec"
+  },
+  "OverflowingBars-v8.0.1-1.20.1-Fabric.jar": {
+    "jarName": "OverflowingBars-v8.0.1-1.20.1-Fabric.jar",
+    "modId": "overflowingbars",
+    "version": "8.0.1",
+    "curseForgeHash": 3679682296,
+    "modrinthHash": "1c713ab088c71082cfab392df602f45cdd6efbc0"
+  },
+  "owo-lib-0.11.2+1.20.jar": {
+    "jarName": "owo-lib-0.11.2+1.20.jar",
+    "modId": "owo",
+    "version": "0.11.2+1.20",
+    "curseForgeHash": 2971442500,
+    "modrinthHash": "be88938ca5df78271e64bc9f85c3575754f33e2a"
+  },
+  "Patchouli-1.20.1-80-FABRIC.jar": {
+    "jarName": "Patchouli-1.20.1-80-FABRIC.jar",
+    "modId": "patchouli",
+    "version": "1.20.1-80-FABRIC",
+    "curseForgeHash": 3005525252,
+    "modrinthHash": "dea3115b8f8184e7a34c706ca51473a3db837f92"
+  },
+  "paucal-0.6.0+1.20.1-fabric.jar": {
+    "jarName": "paucal-0.6.0+1.20.1-fabric.jar",
+    "modId": "paucal",
+    "version": "0.6.0+1.20.1-fabric",
+    "curseForgeHash": 764185042,
+    "modrinthHash": "bd44f55fe67c6743171637a9e57812aae189ec5d"
+  },
+  "PickUpNotifier-v8.0.0-1.20.1-Fabric.jar": {
+    "jarName": "PickUpNotifier-v8.0.0-1.20.1-Fabric.jar",
+    "modId": "pickupnotifier",
+    "version": "8.0.0",
+    "curseForgeHash": 1548346560,
+    "modrinthHash": "1b7884c545556c4b693353ed4cff64aa29d8eb9c"
+  },
+  "Player Hopper-fabric-1.20.1-1.12.jar": {
+    "jarName": "Player Hopper-fabric-1.20.1-1.12.jar",
+    "modId": "playerhopper",
+    "version": "${version}",
+    "curseForgeHash": 3922124752,
+    "modrinthHash": "1dd13c9a9ca447648c7be0668f795dafaa7a65eb"
+  },
+  "player-animation-lib-fabric-1.0.2-rc1+1.20.jar": {
+    "jarName": "player-animation-lib-fabric-1.0.2-rc1+1.20.jar",
+    "modId": "player-animator",
+    "version": "1.0.2-rc1+1.20",
+    "curseForgeHash": 750341031,
+    "modrinthHash": "9182c38bcf614d0ed7091b15f7e099a7f2fb3617"
+  },
+  "polytone-1.20-3.5.22-fabric.jar": {
+    "jarName": "polytone-1.20-3.5.22-fabric.jar",
+    "modId": "polytone",
+    "version": "1.20-3.5.22",
+    "curseForgeHash": 1033056088,
+    "modrinthHash": "53838cbe12464630bc943b06675f36d5f7243278"
+  },
+  "puzzle-fabric-2.3.0+1.20.1.jar": {
+    "jarName": "puzzle-fabric-2.3.0+1.20.1.jar",
+    "modId": "puzzle",
+    "version": "2.3.0",
+    "curseForgeHash": 3035718272,
+    "modrinthHash": "161652a04e173d06fbcfcdbce3f1a318875a87b7"
+  },
+  "PuzzlesLib-v8.1.33-1.20.1-Fabric.jar": {
+    "jarName": "PuzzlesLib-v8.1.33-1.20.1-Fabric.jar",
+    "modId": "puzzleslib",
+    "version": "8.1.33",
+    "curseForgeHash": 1322809292,
+    "modrinthHash": "13282e818c9b5d20ba9f50949e3776d678d6926d"
+  },
+  "reeses_sodium_options-1.7.2+mc1.20.1-build.101.jar": {
+    "jarName": "reeses_sodium_options-1.7.2+mc1.20.1-build.101.jar",
+    "modId": "reeses-sodium-options",
+    "version": "1.7.2+mc1.20.1-build.101",
+    "curseForgeHash": 594864691,
+    "modrinthHash": "206f1b01b99ac3df99ddd84ed96b466a8700412d"
+  },
+  "resolution-control-plus-1.20-3.0.0.jar": {
+    "jarName": "resolution-control-plus-1.20-3.0.0.jar",
+    "modId": "resolutioncontrol",
+    "version": "1.20-3.0.0",
+    "curseForgeHash": 3923045761,
+    "modrinthHash": "644e42beb9e3d591980e584c242874c7802be944"
+  },
+  "resourcefulconfig-fabric-1.20.1-2.1.3.jar": {
+    "jarName": "resourcefulconfig-fabric-1.20.1-2.1.3.jar",
+    "modId": "resourcefulconfig",
+    "version": "2.1.3",
+    "curseForgeHash": 2279038293,
+    "modrinthHash": "d351fd7247c8adc0fe41d6b3a04bf869fdf4ddbc"
+  },
+  "Searchables-fabric-1.20.1-1.0.3.jar": {
+    "jarName": "Searchables-fabric-1.20.1-1.0.3.jar",
+    "modId": "searchables",
+    "version": "1.0.3",
+    "curseForgeHash": 1490916762,
+    "modrinthHash": "3fe28bfd8de8f13adeefb4dd5c9a8f97b233a0a1"
+  },
+  "serverpingerfixer-1.0.4.jar": {
+    "jarName": "serverpingerfixer-1.0.4.jar",
+    "modId": "serverpingerfixer",
+    "version": "1.0.4",
+    "curseForgeHash": 4260432076,
+    "modrinthHash": "e68da275e6246fdb4e0241ba1df35182e1d0ffd2"
+  },
+  "smoothchunk-fabric-1.20.1-4.1.jar": {
+    "jarName": "smoothchunk-fabric-1.20.1-4.1.jar",
+    "modId": "smoothchunk",
+    "version": "1.20.1-4.1",
+    "curseForgeHash": 236756696,
+    "modrinthHash": "1136d8d1ebc37dc7754f22ebe7ee24ac91166ce3"
+  },
+  "smoothscroll-2.2.3.1+1.20.1.jar": {
+    "jarName": "smoothscroll-2.2.3.1+1.20.1.jar",
+    "modId": "smoothscroll",
+    "version": "2.2.3.1",
+    "curseForgeHash": 2560006754,
+    "modrinthHash": "85a0f3c6536901958c49238d292e092ef74ab1b5"
+  },
+  "smoothswapping-0.9.3.2-1.20.1-fabric.jar": {
+    "jarName": "smoothswapping-0.9.3.2-1.20.1-fabric.jar",
+    "modId": "smoothswapping",
+    "version": "0.9.3.2",
+    "curseForgeHash": 671574931,
+    "modrinthHash": "c4073f28f7f149711d390834f42ca5b2a12228c4"
+  },
+  "sodium-extra-0.5.9+mc1.20.1.jar": {
+    "jarName": "sodium-extra-0.5.9+mc1.20.1.jar",
+    "modId": "sodium-extra",
+    "version": "0.5.9+mc1.20.1",
+    "curseForgeHash": 3278445562,
+    "modrinthHash": "0f97ec3f395b223848a63573b1a46cbecf97f19f"
+  },
+  "sodium-fabric-0.5.13+mc1.20.1.jar": {
+    "jarName": "sodium-fabric-0.5.13+mc1.20.1.jar",
+    "modId": "sodium",
+    "version": "0.5.13+mc1.20.1",
+    "curseForgeHash": 2838862230,
+    "modrinthHash": "bcdbf37d9494e405cba210d7a80ed58e756297b5"
+  },
+  "sodium-shadowy-path-blocks-3.4.2.jar": {
+    "jarName": "sodium-shadowy-path-blocks-3.4.2.jar",
+    "modId": "sspb",
+    "version": "3.4.2",
+    "curseForgeHash": 156600349,
+    "modrinthHash": "2afe847da4edb058d0d3afe84741405b8f3b7059"
+  },
+  "sodiumdynamiclights-fabric-1.0.10-1.20.1.jar": {
+    "jarName": "sodiumdynamiclights-fabric-1.0.10-1.20.1.jar",
+    "modId": "sodiumdynamiclights",
+    "version": "1.0.9",
+    "curseForgeHash": 2678477610,
+    "modrinthHash": "096c8946aee20df4fd78aa89882f6e3eb08b7982"
+  },
+  "sodiumoptionsapi-fabric-1.0.10-1.20.1.jar": {
+    "jarName": "sodiumoptionsapi-fabric-1.0.10-1.20.1.jar",
+    "modId": "sodiumoptionsapi",
+    "version": "1.0.10",
+    "curseForgeHash": 4155215705,
+    "modrinthHash": "dc188678ffaceacf6d03a2d693af9a2ac4ed69f5"
+  },
+  "sodiumoptionsmodcompat-fabric-1.0.0-1.20.1.jar": {
+    "jarName": "sodiumoptionsmodcompat-fabric-1.0.0-1.20.1.jar",
+    "modId": "sodiumoptionsmodcompat",
+    "version": "1.0.0",
+    "curseForgeHash": 643496746,
+    "modrinthHash": "5b589b7b515f56e0e0047571dcc67a65bb45c811"
+  },
+  "sound-physics-remastered-fabric-1.20.1-1.5.1.jar": {
+    "jarName": "sound-physics-remastered-fabric-1.20.1-1.5.1.jar",
+    "modId": "sound_physics_remastered",
+    "version": "1.20.1-1.5.1",
+    "curseForgeHash": 4064524549,
+    "modrinthHash": "b06a2eb31bcfe3d98463d1323e4787ac2b378bff"
+  },
+  "spark-1.10.53-fabric.jar": {
+    "jarName": "spark-1.10.53-fabric.jar",
+    "modId": "spark",
+    "version": "1.10.53",
+    "curseForgeHash": 651317422,
+    "modrinthHash": "252de323db10d2b49ef74f8e7a6a5c72929be140"
+  },
+  "stackrefill-1.20.1-4.9.jar": {
+    "jarName": "stackrefill-1.20.1-4.9.jar",
+    "modId": "stackrefill",
+    "version": "4.9",
+    "curseForgeHash": 2512680915,
+    "modrinthHash": "eb3ef7c7be60bcc8f21b9fad9702ab341f6e5eae"
+  },
+  "starlight-1.1.2+fabric.dbc156f.jar": {
+    "jarName": "starlight-1.1.2+fabric.dbc156f.jar",
+    "modId": "starlight",
+    "version": "1.1.2+fabric.dbc156f",
+    "curseForgeHash": 670855488,
+    "modrinthHash": "a03102cab439cbab5a1d7d72cd7c2b4976ddd421"
+  },
+  "structureessentials-fabric-1.20.1-4.8.jar": {
+    "jarName": "structureessentials-fabric-1.20.1-4.8.jar",
+    "modId": "structureessentials",
+    "version": "1.20.1-4.8",
+    "curseForgeHash": 3764358768,
+    "modrinthHash": "8562b9ec3b35d7251073b11937337201446a957d"
+  },
+  "Terralith_1.20.x_v2.5.4.jar": {
+    "jarName": "Terralith_1.20.x_v2.5.4.jar",
+    "modId": "terralith",
+    "version": "2.5.4",
+    "curseForgeHash": 1222598727,
+    "modrinthHash": "79e1409b8db4ce86df9d6d6730f09c4bd8860a30"
+  },
+  "toms_storage_fabric-1.20-1.7.1.jar": {
+    "jarName": "toms_storage_fabric-1.20-1.7.1.jar",
+    "modId": "toms_storage",
+    "version": "1.7.1",
+    "curseForgeHash": 1727769284,
+    "modrinthHash": "adef379e843b6788f0743b035e4658e043baf2f5"
+  },
+  "tooltipfix-1.1.1-1.20.jar": {
+    "jarName": "tooltipfix-1.1.1-1.20.jar",
+    "modId": "tooltipfix",
+    "version": "1.1.1-1.20",
+    "curseForgeHash": 2716477075,
+    "modrinthHash": "de704792c691e3d19316c87c21c9ad2bee6c66c3"
+  },
+  "travelersbackpack-fabric-1.20.1-9.1.43.jar": {
+    "jarName": "travelersbackpack-fabric-1.20.1-9.1.43.jar",
+    "modId": "travelersbackpack",
+    "version": "9.1.43",
+    "curseForgeHash": 722928271,
+    "modrinthHash": "8e05fa0684836aacb959856e0b90282f343d527d"
+  },
+  "treeharvester-1.20.1-9.1.jar": {
+    "jarName": "treeharvester-1.20.1-9.1.jar",
+    "modId": "treeharvester",
+    "version": "9.1",
+    "curseForgeHash": 2363235805,
+    "modrinthHash": "f0223c38cb72aa9427daf8c88cd360c57f691110"
+  },
+  "trinkets-3.7.2.jar": {
+    "jarName": "trinkets-3.7.2.jar",
+    "modId": "trinkets",
+    "version": "3.7.2",
+    "curseForgeHash": 1562565928,
+    "modrinthHash": "d58cc8759587f03f320f188972ca66baa788d008"
+  },
+  "txnilib-fabric-1.0.24-1.20.1.jar": {
+    "jarName": "txnilib-fabric-1.0.24-1.20.1.jar",
+    "modId": "txnilib",
+    "version": "1.0.24",
+    "curseForgeHash": 2948797571,
+    "modrinthHash": "ef3d09633f44a6a7ee818c9872cb12472bc420ba"
+  },
+  "u_team_core-fabric-1.20.1-5.1.4.382.jar": {
+    "jarName": "u_team_core-fabric-1.20.1-5.1.4.382.jar",
+    "modId": "uteamcore",
+    "version": "5.1.4.382",
+    "curseForgeHash": 2536720431,
+    "modrinthHash": "fa128c24a57181d1785a21c48ba4b4d44a016eb3"
+  },
+  "Underground_Village-1.5.2.jar": {
+    "jarName": "Underground_Village-1.5.2.jar",
+    "modId": "underground_village",
+    "version": "1.5.2",
+    "curseForgeHash": 923745349,
+    "modrinthHash": "78abfdcd8d32d967dcd26dfd8377445ec2659feb"
+  },
+  "valkyrienskies-120-2.4.11.jar": {
+    "jarName": "valkyrienskies-120-2.4.11.jar",
+    "modId": "valkyrienskies",
+    "version": "2.4.11",
+    "curseForgeHash": 2815896522,
+    "modrinthHash": "35cd1572a6c1b7ef8060b2232a059c5f894a8b41"
+  },
+  "villagerconfig-4.1.2+1.20.1.jar": {
+    "jarName": "villagerconfig-4.1.2+1.20.1.jar",
+    "modId": "villagerconfig",
+    "version": "4.1.2+1.20.1",
+    "curseForgeHash": 2780317548,
+    "modrinthHash": "bd106010879bdf05b370e712c4512b7f3cd79a61"
+  },
+  "VisualWorkbench-v8.0.1-1.20.1-Fabric.jar": {
+    "jarName": "VisualWorkbench-v8.0.1-1.20.1-Fabric.jar",
+    "modId": "visualworkbench",
+    "version": "8.0.1",
+    "curseForgeHash": 3556593623,
+    "modrinthHash": "fa802fa9736101df6cd40b29c427ae29291eb15c"
+  },
+  "YAHA-0.4.0.jar": {
+    "jarName": "YAHA-0.4.0.jar",
+    "modId": "yaha",
+    "version": "0.4.0",
+    "curseForgeHash": 1340667866,
+    "modrinthHash": "6aaddd0f67e4f2626cbc6ba11a3468a14d1b3dd3"
+  },
+  "yet_another_config_lib_v3-3.6.6+1.20.1-fabric.jar": {
+    "jarName": "yet_another_config_lib_v3-3.6.6+1.20.1-fabric.jar",
+    "modId": "yet_another_config_lib_v3",
+    "version": "3.6.6+1.20.1-fabric",
+    "curseForgeHash": 4220070944,
+    "modrinthHash": "dc5ac6c6c4d1e48e8e520b9a41b41e704e82cf55"
+  },
+  "YungsApi-1.20-Fabric-4.0.6.jar": {
+    "jarName": "YungsApi-1.20-Fabric-4.0.6.jar",
+    "modId": "yungsapi",
+    "version": "1.20-Fabric-4.0.6",
+    "curseForgeHash": 3864163444,
+    "modrinthHash": "8d39c739b534e7351e9fdabf045f171a4e45c98a"
+  },
+  "YungsBetterDesertTemples-1.20-Fabric-3.0.3.jar": {
+    "jarName": "YungsBetterDesertTemples-1.20-Fabric-3.0.3.jar",
+    "modId": "betterdeserttemples",
+    "version": "1.20-Fabric-3.0.3",
+    "curseForgeHash": 495356622,
+    "modrinthHash": "b8de6410b1ae57a49848f172d5310dc79e731b25"
+  },
+  "YungsBetterDungeons-1.20-Fabric-4.0.4.jar": {
+    "jarName": "YungsBetterDungeons-1.20-Fabric-4.0.4.jar",
+    "modId": "betterdungeons",
+    "version": "1.20-Fabric-4.0.4",
+    "curseForgeHash": 2801013234,
+    "modrinthHash": "cb4ea32fe75c9dbcd62f6f3d3f912c1b79ac697a"
+  },
+  "YungsBetterEndIsland-1.20-Fabric-2.0.6.jar": {
+    "jarName": "YungsBetterEndIsland-1.20-Fabric-2.0.6.jar",
+    "modId": "betterendisland",
+    "version": "1.20-Fabric-2.0.6",
+    "curseForgeHash": 3065227995,
+    "modrinthHash": "169bc72b247240b79cad00751e2d5a2b7493a389"
+  },
+  "YungsBetterJungleTemples-1.20-Fabric-2.0.5.jar": {
+    "jarName": "YungsBetterJungleTemples-1.20-Fabric-2.0.5.jar",
+    "modId": "betterjungletemples",
+    "version": "1.20-Fabric-2.0.5",
+    "curseForgeHash": 1031560705,
+    "modrinthHash": "e0c5366159af63c1a0b110ce1a62750d3d75d978"
+  },
+  "YungsBetterMineshafts-1.20-Fabric-4.0.4.jar": {
+    "jarName": "YungsBetterMineshafts-1.20-Fabric-4.0.4.jar",
+    "modId": "bettermineshafts",
+    "version": "1.20-Fabric-4.0.4",
+    "curseForgeHash": 4192399855,
+    "modrinthHash": "dda3af404d6958f6fed882b8b4ae7827ac78944b"
+  },
+  "YungsBetterNetherFortresses-1.20-Fabric-2.0.6.jar": {
+    "jarName": "YungsBetterNetherFortresses-1.20-Fabric-2.0.6.jar",
+    "modId": "betterfortresses",
+    "version": "1.20-Fabric-2.0.6",
+    "curseForgeHash": 2871372311,
+    "modrinthHash": "837560db615bad870809e09436e943c4324301d1"
+  },
+  "YungsBetterOceanMonuments-1.20-Fabric-3.0.4.jar": {
+    "jarName": "YungsBetterOceanMonuments-1.20-Fabric-3.0.4.jar",
+    "modId": "betteroceanmonuments",
+    "version": "1.20-Fabric-3.0.4",
+    "curseForgeHash": 3761173128,
+    "modrinthHash": "e4e512ae388a57d4eb383657e52707c01283d7be"
+  },
+  "YungsBetterStrongholds-1.20-Fabric-4.0.3.jar": {
+    "jarName": "YungsBetterStrongholds-1.20-Fabric-4.0.3.jar",
+    "modId": "betterstrongholds",
+    "version": "1.20-Fabric-4.0.3",
+    "curseForgeHash": 2148029780,
+    "modrinthHash": "f7a5eb03935abe845c6691ae99ae42889fdd5da1"
+  },
+  "YungsBetterWitchHuts-1.20-Fabric-3.0.3.jar": {
+    "jarName": "YungsBetterWitchHuts-1.20-Fabric-3.0.3.jar",
+    "modId": "betterwitchhuts",
+    "version": "1.20-Fabric-3.0.3",
+    "curseForgeHash": 27216915,
+    "modrinthHash": "2803abcf20bf150aa735faa409a23406da69415c"
+  },
+  "zoomify-2.15.2+1.20.1.jar": {
+    "jarName": "zoomify-2.15.2+1.20.1.jar",
+    "modId": "zoomify",
+    "version": "2.15.2+1.20.1",
+    "curseForgeHash": 1457984150,
+    "modrinthHash": "38037defa483b7ee92a979313faf10f27d129174"
+  }
+}
