@@ -1,0 +1,25 @@
+filename = 'hex-spellwheel-fabric-1.1.1.jar'
+name = 'Hex Spell Wheel'
+side = 'client'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1.1-fabric'
+
+[download]
+hash = '6e6d6a1a06726aff073c1daf75f6b00447bd2f6336927e08030f29d60d175356b6694d58f2916e1fff103756b3101be4a92cecef023dcd1cadd5567563fa00fa'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/wrrWnqYi/versions/rgN5Bpzv/hex-spellwheel-fabric-1.1.1.jar'
+
+[update.modrinth]
+mod-id = 'wrrWnqYi'
+version = 'rgN5Bpzv'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'lhGA9TYQ'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'nTW3yKrm'
+type = 'REQUIRED'
